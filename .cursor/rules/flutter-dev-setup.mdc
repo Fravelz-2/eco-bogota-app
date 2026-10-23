@@ -1,0 +1,33 @@
+---
+description: Entorno local Flutter — Android SDK, JDK 17, .env
+globs: android/**/*,pubspec.yaml,.env*,README.md,scripts/**/*
+alwaysApply: false
+---
+
+# Dev local — eco-bogota-app
+
+## Android en Arch / Linux
+
+Java 26 del sistema **rompe Gradle** → usar **JDK 17**:
+
+```bash
+export JAVA_HOME="$HOME/.local/share/jdk-17"
+export ANDROID_HOME="$HOME/Android/Sdk"
+./scripts/android-env.sh flutter run
+```
+
+Config global recomendada:
+
+```bash
+flutter config --android-sdk ~/Android/Sdk
+flutter config --jdk-dir ~/.local/share/jdk-17
+```
+
+## Variables
+
+Copiar `.env.example` → `.env` con `API_BASE_URL` apuntando a `eco-bogota-api` local.
+
+## Repo hermano
+
+- Web + admin: `../web/`
+- API: `../api/`

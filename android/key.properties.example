@@ -1,0 +1,4 @@
+storePassword=change-me
+keyPassword=change-me
+keyAlias=eco-bogota
+storeFile=eco-bogota-release.jks

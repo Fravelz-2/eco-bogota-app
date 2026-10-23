@@ -1,0 +1,38 @@
+---
+description: Dónde colocar pantallas, widgets y servicios en EcoBogotá (Flutter)
+globs: lib/**/*
+alwaysApply: false
+---
+
+# Alcance de código — eco-bogota-app
+
+## Features
+
+| Feature | Contenido |
+| --- | --- |
+| `classifier` | cámara, resultado IA, tips |
+| `map` | puntos ecológicos, recicladores |
+| `reports` | reportes ciudadanos |
+| `education` | artículos, retos |
+| `stats` | impacto, rankings |
+| `auth` | login, roles |
+| `shell` | bottom nav, main_shell |
+| `home` | pantalla inicio |
+
+## Mapa de carpetas
+
+| Alcance | Ubicación |
+| --- | --- |
+| App root | `lib/main.dart` |
+| Pantallas actuales | `lib/screens/` → migrar a `lib/features/<feature>/` en Fase 1 |
+| Tema | `lib/theme/` |
+| Modelos | `lib/models/` → `lib/features/<feature>/models/` |
+| API / repos | `lib/services/`, `lib/repositories/` |
+| Config env | `lib/config/` |
+| Widgets compartidos | `lib/core/widgets/` |
+
+## Reglas
+
+- Providers/repos por dominio, no globales prematuros.
+- Mock data solo en dev/tests (`lib/data/mock_data.dart`).
+- Imports relativos dentro de la feature.
