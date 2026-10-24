@@ -1,38 +1,68 @@
-# EcoBogotá App
+<h1 align="center">EcoBogotá App</h1>
 
-[English version](./README.EN.md)
+<p align="center">
+  <img src="assets/readme-hero.jpg" alt="Banner carbón de un teléfono con un mapa" width="100%">
+</p>
 
-App móvil de EcoBogotá para Android e iOS: clasificar residuos y usar el servicio desde el teléfono. El backend es [eco-bogota-api](https://github.com/FraVelz/eco-bogota-api). El sitio está en [eco-bogota-web](https://github.com/FraVelz/eco-bogota-web).
+<p align="center">La app Flutter existe y tiene pruebas. El piloto la dejó fuera.</p>
 
-| | |
-| --- | --- |
-| Autor | [Fravelz](https://github.com/FraVelz) |
-| Licencia | No hay archivo de licencia en el repositorio. |
+Cliente móvil del mapa, con CI. El workspace del piloto no la incluye. Pulirla no vuelve presentable a EcoBogotá.
 
-## Tecnologías
+<p align="center">
+  <a href="https://github.com/FraVelz/eco-bogota-app/actions/workflows/ci.yml"><img src="https://github.com/FraVelz/eco-bogota-app/actions/workflows/ci.yml/badge.svg" alt="Estado de CI"></a>
+</p>
 
-- Flutter, Dart
-- Mapas con flutter_map
+<p align="center">
+  <a href="https://skillicons.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,githubactions&theme=dark&perline=6">
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter,githubactions&theme=light&perline=6">
+      <img alt="Flutter, GitHub Actions" src="https://skillicons.dev/icons?i=flutter,githubactions&perline=6">
+    </picture>
+  </a>
+</p>
 
-## Estructura base
+## ✨ Características
 
-Esqueleto del repositorio. El contenido interno cambia; estas piezas se mantienen.
+- App Flutter con `flutter test`.
+- CI en `ci.yml`.
+- Fuera del piloto. No es la pieza que se enseña.
 
-```text
-lib/          aplicación
-  screens/    pantallas
-  data/       datos
-  services/   servicios
-android/      proyecto Android
-ios/          proyecto iOS
-test/         pruebas
-```
+> [!NOTE]
+> El piloto cerrado es web + API. Esta app quedó al margen de ese corte.
 
-## Puesta en marcha
+## 🛠️ Tecnologías
+
+- **Flutter** — Android, iOS y escritorio del repo.
+- **GitHub Actions** — `ci.yml`.
+
+## 🚀 Inicio rápido
 
 ```bash
 flutter pub get
-flutter run --dart-define=API_BASE_URL=https://tu-api.example/api/v1
+flutter test
 ```
 
-`.env.example` es solo referencia: la URL de la API entra por `--dart-define`.
+> [!IMPORTANT]
+> Hace falta el SDK de Flutter. `flutter pub get` baja lo que marca `pubspec.yaml`.
+
+## 📖 Uso
+
+`flutter test` corre la suite. `./run.sh` es el arranque que ya trae el repo.
+
+> [!TIP]
+> Si quieres ver EcoBogotá, abre eco-bogota-web junto a la API. Esta app no completa esa demo.
+
+## 🤝 Contribuir
+
+> [!CAUTION]
+> Pulir la app no mete el piloto en el portafolio. El corte que se enseña no la incluye.
+
+Repositorio de [FraVelz](https://github.com/FraVelz).
+
+> [!WARNING]
+> No subas `.env`. El ejemplo es `.env.example`.
+
+## 📄 Licencia
+
+Este repositorio no incluye un archivo de licencia.
