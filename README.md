@@ -22,7 +22,7 @@ Cliente móvil del mapa, con CI. El workspace del piloto no la incluye. Pulirla 
   </a>
 </p>
 
-## ✨ Características
+## Características
 
 - App Flutter con `flutter test`.
 - CI en `ci.yml`.
@@ -31,12 +31,12 @@ Cliente móvil del mapa, con CI. El workspace del piloto no la incluye. Pulirla 
 > [!NOTE]
 > El piloto cerrado es web + API. Esta app quedó al margen de ese corte.
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 - **Flutter** — Android, iOS y escritorio del repo.
 - **GitHub Actions** — `ci.yml`.
 
-## 🚀 Inicio rápido
+## Inicio rápido
 
 ```bash
 flutter pub get
@@ -46,14 +46,14 @@ flutter test
 > [!IMPORTANT]
 > Hace falta el SDK de Flutter. `flutter pub get` baja lo que marca `pubspec.yaml`.
 
-## 📖 Uso
+## Uso
 
 `flutter test` corre la suite. `./run.sh` es el arranque que ya trae el repo.
 
 > [!TIP]
 > Si quieres ver EcoBogotá, abre eco-bogota-web junto a la API. Esta app no completa esa demo.
 
-## 🤝 Contribuir
+## Contribuir
 
 > [!CAUTION]
 > Pulir la app no mete el piloto en el portafolio. El corte que se enseña no la incluye.
@@ -63,6 +63,6 @@ Repositorio de [FraVelz](https://github.com/FraVelz).
 > [!WARNING]
 > No subas `.env`. El ejemplo es `.env.example`.
 
-## 📄 Licencia
+## Licencia
 
 Este repositorio no incluye un archivo de licencia.
