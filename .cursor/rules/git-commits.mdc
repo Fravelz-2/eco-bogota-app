@@ -27,5 +27,5 @@ When creating or amending commits on behalf of the user:
 
 ## `/auto-commit`
 
-Follow [`.cursor/commands/auto-commit.md`](../commands/auto-commit.md) for message style.
+Follow `~/.cursor/commands/auto-commit.md` for message style.
 **Never** restore deleted files before committing unless the user explicitly asks.
